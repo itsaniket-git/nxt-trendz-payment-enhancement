@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/nxt-trendz-payment-enhancement/static/css/main.ba2157da.chunk.css",
+    "main.js": "/nxt-trendz-payment-enhancement/static/js/main.5b54ef55.chunk.js",
+    "main.js.map": "/nxt-trendz-payment-enhancement/static/js/main.5b54ef55.chunk.js.map",
+    "runtime-main.js": "/nxt-trendz-payment-enhancement/static/js/runtime-main.b8064742.js",
+    "runtime-main.js.map": "/nxt-trendz-payment-enhancement/static/js/runtime-main.b8064742.js.map",
+    "static/css/2.ed92bf4e.chunk.css": "/nxt-trendz-payment-enhancement/static/css/2.ed92bf4e.chunk.css",
+    "static/js/2.d2fd12af.chunk.js": "/nxt-trendz-payment-enhancement/static/js/2.d2fd12af.chunk.js",
+    "static/js/2.d2fd12af.chunk.js.map": "/nxt-trendz-payment-enhancement/static/js/2.d2fd12af.chunk.js.map",
+    "index.html": "/nxt-trendz-payment-enhancement/index.html",
+    "static/css/2.ed92bf4e.chunk.css.map": "/nxt-trendz-payment-enhancement/static/css/2.ed92bf4e.chunk.css.map",
+    "static/css/main.ba2157da.chunk.css.map": "/nxt-trendz-payment-enhancement/static/css/main.ba2157da.chunk.css.map",
+    "static/js/2.d2fd12af.chunk.js.LICENSE.txt": "/nxt-trendz-payment-enhancement/static/js/2.d2fd12af.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.b8064742.js",
+    "static/css/2.ed92bf4e.chunk.css",
+    "static/js/2.d2fd12af.chunk.js",
+    "static/css/main.ba2157da.chunk.css",
+    "static/js/main.5b54ef55.chunk.js"
+  ]
+}
